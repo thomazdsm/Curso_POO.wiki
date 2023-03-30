@@ -1,1 +1,1 @@
-WiKi criada com auxilio do ChatGPT por mim! <[TSM Web Developer](http://tsmdevops.azurewebsites.net/)>.
+WiKi criada por mim com auxilio do ChatGPT! <[TSM Web Developer](http://tsmdevops.azurewebsites.net/)>.
